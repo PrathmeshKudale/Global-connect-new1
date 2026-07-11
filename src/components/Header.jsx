@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { withBase } from '../assetPath'
 
 const NAV_LINKS = [
   ['home', 'Home'],
@@ -23,7 +24,7 @@ export default function Header({ page, onNavigate, studentLabel }) {
     <header className="top">
       <div className="nav">
         <a className="brand" href="#" onClick={(e) => { e.preventDefault(); go('home') }}>
-          <span className="logo"><img src="/GC.png" alt="Global Connect" /></span>
+          <span className="logo"><img src={withBase('GC.png')} alt="Global Connect" /></span>
         </a>
         <button className="menu" onClick={() => setOpen((o) => !o)}>Menu</button>
         <nav className={'links' + (open ? ' open' : '')}>

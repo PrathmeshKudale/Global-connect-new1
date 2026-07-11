@@ -1,3 +1,5 @@
+import { withBase } from '../assetPath'
+
 export default function AboutPage() {
   return (
     <section className="page wrap">
@@ -83,14 +85,14 @@ export default function AboutPage() {
       </div>
       <div className="team-lead-grid">
         <div className="card team-card">
-          <img className="team-avatar-photo" src="/team/nachiket-bhadrapur.png" alt="Mr. Nachiket Bhadrapur" />
+          <img className="team-avatar-photo" src={withBase('team/nachiket-bhadrapur.png')} alt="Mr. Nachiket Bhadrapur" />
           <h4>Mr. Nachiket Bhadrapur</h4>
           <p className="team-role">Founder &amp; Strategic Leader</p>
           <p className="team-org">Hope Foundation · Social Entrepreneur</p>
           <p className="team-bio">Leading the vision of creating social impact through education and innovation.</p>
         </div>
         <div className="card team-card">
-          <img className="team-avatar-photo" src="/team/omkar-shinde.png" alt="Mr. Omkar Shinde" />
+          <img className="team-avatar-photo" src={withBase('team/omkar-shinde.png')} alt="Mr. Omkar Shinde" />
           <h4>Mr. Omkar Shinde</h4>
           <p className="team-role">CEO – Global Connect</p>
           <p className="team-org">AI Educator · Innovation Leader</p>

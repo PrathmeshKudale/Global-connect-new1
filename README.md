@@ -30,6 +30,25 @@ npm run dev      # local dev server
 npm run build    # production build to dist/
 ```
 
+## Deploying to GitHub Pages
+
+**Do not upload this source folder as-is to GitHub Pages** — it will show a blank page, because
+GitHub Pages only serves plain files and cannot compile JSX or resolve `import react from 'react'`
+in the browser. You must build it first:
+
+```bash
+npm install
+npm run build
+```
+
+This creates a `dist/` folder containing plain HTML/CSS/JS. **Upload the *contents* of `dist/`**
+(not the source folder) to GitHub Pages — e.g. push them to a `gh-pages` branch, or set your repo's
+Pages source to a `docs/` folder and copy `dist/*` into it.
+
+The project is already configured (`vite.config.js` → `base: './'`, plus a `withBase()` helper used
+for every image/game/logo path) so it works correctly whether it's hosted at a domain root or in a
+GitHub Pages subfolder like `username.github.io/repo-name/`.
+
 ## Notes
 
 - Student profile and progress are still stored in `localStorage` under the same keys as before, so no data model changed.

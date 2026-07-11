@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
 import { simDefs } from '../data/sessions'
+import { withBase } from '../assetPath'
 import NeuralNetLab from '../components/NeuralNetLab'
 import PromptBuilder from '../components/PromptBuilder'
 import PixelVision from '../components/PixelVision'
 
 const IFRAME_SIM = {
-  session1quiz: { title: 'Session 1 Quiz', desc: 'Test your knowledge of AI basics.', src: '/games/session1-quiz.html' },
-  session2quiz: { title: 'Session 2 Quiz', desc: 'AI concepts, prompting, and ethics challenge.', src: '/games/session2-quiz.html' },
-  promptsorter: { title: 'The Prompt Sorter', desc: 'Sort prompts: normal chat or Game Maker?', src: '/games/prompt-sorter.html' },
+  session1quiz: { title: 'Session 1 Quiz', desc: 'Test your knowledge of AI basics.', src: withBase('games/session1-quiz.html') },
+  session2quiz: { title: 'Session 2 Quiz', desc: 'AI concepts, prompting, and ethics challenge.', src: withBase('games/session2-quiz.html') },
+  promptsorter: { title: 'The Prompt Sorter', desc: 'Sort prompts: normal chat or Game Maker?', src: withBase('games/prompt-sorter.html') },
 }
 
 export default function SimulationsPage({ addProgress }) {

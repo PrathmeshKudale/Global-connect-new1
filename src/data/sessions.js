@@ -1,8 +1,10 @@
+import { withBase } from '../assetPath'
+
 export const sessions = [
   {
     title: 'Introduction to AI and Computer Basics',
     icon: '🤖',
-    img: '/images/ai-basics.png',
+    img: withBase('/images/ai-basics.png'),
     project: 'AI timeline + robot drawing',
     data: 'AI means computers learn patterns from examples. Computers use input, process, output, memory, and software.',
     activity: 'Write 3 AI examples from home or school, then draw input-process-output.',
@@ -15,7 +17,7 @@ export const sessions = [
   {
     title: 'Types of AI, Prompting, Ethical AI',
     icon: '⚖️',
-    img: '/images/ai-types-prompting-ethics.png',
+    img: withBase('/images/ai-types-prompting-ethics.png'),
     project: 'Safe AI pledge',
     data: 'Narrow AI does one task. Strong prompts include role, task, audience, format, and safety.',
     activity: 'Create one strong prompt and one safe AI rule for students.',
@@ -28,7 +30,7 @@ export const sessions = [
   {
     title: 'AI for Academics & Generative AI',
     icon: '✨',
-    img: '/images/ai-academics.png',
+    img: withBase('/images/ai-academics.png'),
     project: 'Study helper prompt pack',
     data: 'Generative AI can create text, images, summaries, and ideas, but students must verify facts.',
     activity: 'Ask AI for a study plan, then mark which parts need teacher checking.',
@@ -41,7 +43,7 @@ export const sessions = [
   {
     title: 'Basics of Coding Languages',
     icon: '💻',
-    img: '/images/coding-languages.png',
+    img: withBase('/images/coding-languages.png'),
     project: 'First code sheet',
     data: 'HTML structures pages, CSS styles them, JavaScript adds action, Python is friendly for logic.',
     activity: 'Run one hello program and explain what each line does.',
@@ -55,7 +57,7 @@ export const sessions = [
   {
     title: 'Basics of HTML',
     icon: '🌐',
-    img: '/images/html-basics.png',
+    img: withBase('/images/html-basics.png'),
     project: 'Personal profile page',
     data: 'HTML uses tags like headings, paragraphs, images, links, and buttons to create page structure.',
     activity: 'Build a mini profile page in the Code Lab with one button.',
@@ -68,7 +70,7 @@ export const sessions = [
   {
     title: 'Basics of Website Development',
     icon: '🎨',
-    img: '/images/website-development.png',
+    img: withBase('/images/website-development.png'),
     project: 'Mini portfolio',
     data: 'Frontend is what users see. Backend stores and processes data. Static sites need no backend.',
     activity: 'Draw a website map with home, videos, games, and dashboard pages.',
@@ -81,7 +83,7 @@ export const sessions = [
   {
     title: 'Basic Game Development',
     icon: '🎮',
-    img: '/images/game-development.png',
+    img: withBase('/images/game-development.png'),
     project: 'First learning game',
     data: 'Games use rules, input, score, feedback, levels, and clear goals.',
     activity: 'Design a 3-rule game that teaches one AI concept.',
@@ -94,7 +96,7 @@ export const sessions = [
   {
     title: 'Chatbot Generation',
     icon: '💬',
-    img: '/images/chatbot-generation.png',
+    img: withBase('/images/chatbot-generation.png'),
     project: 'School chatbot plan',
     data: 'Chatbots use intents, examples, responses, and safety limits to guide conversations.',
     activity: 'Write 5 student questions and safe chatbot answers.',
@@ -107,7 +109,7 @@ export const sessions = [
   {
     title: 'Basic App Development',
     icon: '📱',
-    img: '/images/app-development.png',
+    img: withBase('/images/app-development.png'),
     project: 'Helpful school app idea',
     data: 'Apps solve user problems with screens, buttons, data, and feedback.',
     activity: 'Sketch 3 screens for an app that helps your class.',
@@ -120,7 +122,7 @@ export const sessions = [
   {
     title: 'IoT Introduction',
     icon: '🔌',
-    img: '/images/iot-introduction.png',
+    img: withBase('/images/iot-introduction.png'),
     project: 'Smart classroom sensor',
     data: 'IoT connects sensors and devices. AI can use sensor data to make useful decisions.',
     activity: 'Design one sensor for classroom safety or energy saving.',
@@ -171,13 +173,13 @@ export const simDefs = [
 ]
 
 export const games = [
-  ['quiz', 'Prompt Detective', 'Good or bad prompt? You decide!', '/games/prompt-detective.html'],
-  ['balance', 'AI Detective', 'Spot the AI hallucination before it fools you.', '/games/ai-detective.html'],
-  ['htmldebugger', 'HTML Debugger Pro', 'Find and fix the buggy HTML syntax.', '/games/html-debugger.html'],
-  ['repairshop', 'Website Repair Shop', 'Fix real bugs to satisfy each customer request.', '/games/website-repair-shop.html'],
-  ['robot', 'Train the Robot', 'Teach an AI, then test what it learned.', '/games/train-the-robot.html'],
-  ['pixel', 'Pixel Code Lab', 'Decode binary and RGB like a computer sees images.', '/games/pixel-code-lab.html'],
-  ['gamemaker', 'Game Maker Match-Up', 'Match tech words to their kid-friendly meaning.', '/games/game-maker-matchup.html'],
+  ['quiz', 'Prompt Detective', 'Good or bad prompt? You decide!', withBase('/games/prompt-detective.html')],
+  ['balance', 'AI Detective', 'Spot the AI hallucination before it fools you.', withBase('/games/ai-detective.html')],
+  ['htmldebugger', 'HTML Debugger Pro', 'Find and fix the buggy HTML syntax.', withBase('/games/html-debugger.html')],
+  ['repairshop', 'Website Repair Shop', 'Fix real bugs to satisfy each customer request.', withBase('/games/website-repair-shop.html')],
+  ['robot', 'Train the Robot', 'Teach an AI, then test what it learned.', withBase('/games/train-the-robot.html')],
+  ['pixel', 'Pixel Code Lab', 'Decode binary and RGB like a computer sees images.', withBase('/games/pixel-code-lab.html')],
+  ['gamemaker', 'Game Maker Match-Up', 'Match tech words to their kid-friendly meaning.', withBase('/games/game-maker-matchup.html')],
 ]
 
 export const compilerLinks = {
